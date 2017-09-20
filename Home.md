@@ -1,4 +1,4 @@
-# Welcome to the local-weather-app wiki!
+# Welcome to the LocalCast Weather wiki!
 > This is where all project related design information will reside.
 
 ## Wireframe Design
